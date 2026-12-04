@@ -1,1876 +1,1876 @@
 {
 "KR": {
 "000100": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.52,
 "prevClose": null,
-"price": 79000.0,
+"price": 77800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "000150": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.22,
 "prevClose": null,
-"price": 736000.0,
+"price": 745000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "000240": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.3,
 "prevClose": null,
-"price": 19960.0,
+"price": 19900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "000250": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -4.23,
 "prevClose": null,
-"price": 203500.0,
+"price": 194900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "000270": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.81,
 "prevClose": null,
-"price": 99000.0,
+"price": 99800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "000500": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.08,
 "prevClose": null,
-"price": 278000.0,
+"price": 275000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "000660": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 6.81,
 "prevClose": null,
-"price": 1337000.0,
+"price": 1428000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "000720": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.12,
 "prevClose": null,
-"price": 83800.0,
+"price": 83900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "000810": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.53,
 "prevClose": null,
-"price": 566000.0,
+"price": 569000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "000880": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.05,
 "prevClose": null,
-"price": 87900.0,
+"price": 86100.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "000990": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.6,
 "prevClose": null,
-"price": 81500.0,
+"price": 82800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "001040": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.98,
 "prevClose": null,
-"price": 131400.0,
+"price": 128800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "001440": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -4.21,
 "prevClose": null,
-"price": 23750.0,
+"price": 22750.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "001450": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.55,
 "prevClose": null,
-"price": 36200.0,
+"price": 36000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "001720": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.68,
 "prevClose": null,
-"price": 132800.0,
+"price": 131900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "002380": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.93,
 "prevClose": null,
-"price": 389000.0,
+"price": 396500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "002790": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.04,
 "prevClose": null,
-"price": 29450.0,
+"price": 28850.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "003230": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.48,
 "prevClose": null,
-"price": 1261000.0,
+"price": 1267000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "003490": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.8,
 "prevClose": null,
-"price": 31150.0,
+"price": 31400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "003550": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.1,
 "prevClose": null,
-"price": 98400.0,
+"price": 98300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "003670": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.42,
 "prevClose": null,
-"price": 190000.0,
+"price": 189200.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "003690": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.08,
 "prevClose": null,
-"price": 12020.0,
+"price": 12010.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "004020": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.36,
 "prevClose": null,
-"price": 27800.0,
+"price": 27700.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "004170": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.31,
 "prevClose": null,
-"price": 267000.0,
+"price": 263500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "004370": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.29,
 "prevClose": null,
-"price": 348000.0,
+"price": 349000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "004800": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.07,
 "prevClose": null,
-"price": 148900.0,
+"price": 148800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "004990": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.31,
 "prevClose": null,
-"price": 22900.0,
+"price": 22600.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "005290": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.72,
 "prevClose": null,
-"price": 37750.0,
+"price": 38400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "005380": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.43,
 "prevClose": null,
-"price": 280000.0,
+"price": 284000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "005440": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.93,
 "prevClose": null,
-"price": 10720.0,
+"price": 10620.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "005490": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.37,
 "prevClose": null,
-"price": 269000.0,
+"price": 270000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "005830": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.37,
 "prevClose": null,
-"price": 162200.0,
+"price": 161600.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "005850": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 2.08,
 "prevClose": null,
-"price": 40800.0,
+"price": 41650.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "005930": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 4.23,
 "prevClose": null,
-"price": 201000.0,
+"price": 209500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "005940": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.78,
 "prevClose": null,
-"price": 25250.0,
+"price": 24800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "006260": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.28,
 "prevClose": null,
-"price": 233500.0,
+"price": 230500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "006280": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.96,
 "prevClose": null,
-"price": 127400.0,
+"price": 124900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "006360": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 2.68,
 "prevClose": null,
-"price": 31750.0,
+"price": 32600.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "006400": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.31,
 "prevClose": null,
-"price": 478500.0,
+"price": 480000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "006800": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.73,
 "prevClose": null,
-"price": 27550.0,
+"price": 27350.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "007070": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.92,
 "prevClose": null,
-"price": 20800.0,
+"price": 20400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "007340": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 5.73,
 "prevClose": null,
-"price": 41000.0,
+"price": 43350.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "007660": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.42,
 "prevClose": null,
-"price": 84800.0,
+"price": 86000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "007810": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.49,
 "prevClose": null,
-"price": 82000.0,
+"price": 82400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "008770": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.64,
 "prevClose": null,
-"price": 36650.0,
+"price": 36050.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "008930": {
-"at": "2026-12-04T08:59",
+"at": "2026-12-04T09:51",
 "change": 0.0,
 "prevClose": null,
 "price": 56900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "009150": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 3.4,
 "prevClose": null,
-"price": 1060000.0,
+"price": 1096000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "009420": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.94,
 "prevClose": null,
-"price": 63800.0,
+"price": 64400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "009540": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.18,
 "prevClose": null,
-"price": 252500.0,
+"price": 247000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "009830": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.63,
 "prevClose": null,
-"price": 24550.0,
+"price": 24950.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "009970": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.88,
 "prevClose": null,
-"price": 159700.0,
+"price": 156700.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "010060": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.67,
 "prevClose": null,
-"price": 209500.0,
+"price": 206000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "010120": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.15,
 "prevClose": null,
-"price": 172000.0,
+"price": 168300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "010130": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.34,
 "prevClose": null,
-"price": 870000.0,
+"price": 873000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "010140": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.83,
 "prevClose": null,
-"price": 16600.0,
+"price": 16130.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "010170": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.82,
 "prevClose": null,
-"price": 14670.0,
+"price": 14790.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "010950": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.37,
 "prevClose": null,
-"price": 102300.0,
+"price": 100900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "011070": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.3,
 "prevClose": null,
-"price": 334000.0,
+"price": 335000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "011170": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.5,
 "prevClose": null,
-"price": 46700.0,
+"price": 46000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "011200": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.22,
 "prevClose": null,
-"price": 23150.0,
+"price": 23100.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "011780": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.23,
 "prevClose": null,
-"price": 97500.0,
+"price": 96300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "011790": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.58,
 "prevClose": null,
-"price": 75900.0,
+"price": 77100.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "012330": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.56,
 "prevClose": null,
-"price": 355500.0,
+"price": 357500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "012450": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.8,
 "prevClose": null,
-"price": 751000.0,
+"price": 745000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "0126Z0": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.95,
 "prevClose": null,
-"price": 385000.0,
+"price": 377500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "012750": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.47,
 "prevClose": null,
-"price": 105700.0,
+"price": 105200.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "014680": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.25,
 "prevClose": null,
-"price": 201000.0,
+"price": 200500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "015760": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.42,
 "prevClose": null,
-"price": 26850.0,
+"price": 26200.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "016360": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.24,
 "prevClose": null,
-"price": 82400.0,
+"price": 82200.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "017670": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.97,
 "prevClose": null,
-"price": 71100.0,
+"price": 72500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "017800": {
-"at": "2026-12-04T08:59",
+"at": "2026-12-04T09:51",
 "change": 0.0,
 "prevClose": null,
 "price": 67500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "018260": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 5.16,
 "prevClose": null,
-"price": 232500.0,
+"price": 244500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "018670": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.46,
 "prevClose": null,
-"price": 216500.0,
+"price": 215500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "018880": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.54,
 "prevClose": null,
-"price": 3680.0,
+"price": 3660.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "020150": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 6.54,
 "prevClose": null,
-"price": 45900.0,
+"price": 48900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "020560": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.32,
 "prevClose": null,
-"price": 8360.0,
+"price": 8470.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "021240": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.92,
 "prevClose": null,
-"price": 99200.0,
+"price": 97300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "022100": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.64,
 "prevClose": null,
-"price": 23550.0,
+"price": 23700.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "023530": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.25,
 "prevClose": null,
-"price": 80400.0,
+"price": 80200.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "024110": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.67,
+"prevClose": null,
+"price": 18820.0,
+"src": "naver",
+"status": "OPEN"
+},
+"026960": {
+"at": "2026-12-04T09:51",
+"change": 0.59,
+"prevClose": null,
+"price": 25600.0,
+"src": "naver",
+"status": "OPEN"
+},
+"028050": {
+"at": "2026-12-04T09:51",
+"change": 1.37,
+"prevClose": null,
+"price": 66600.0,
+"src": "naver",
+"status": "OPEN"
+},
+"028260": {
+"at": "2026-12-04T09:51",
+"change": 2.48,
+"prevClose": null,
+"price": 310500.0,
+"src": "naver",
+"status": "OPEN"
+},
+"028300": {
+"at": "2026-12-04T09:51",
+"change": -1.66,
+"prevClose": null,
+"price": 29700.0,
+"src": "naver",
+"status": "OPEN"
+},
+"028670": {
+"at": "2026-12-04T09:51",
+"change": -1.12,
+"prevClose": null,
+"price": 5300.0,
+"src": "naver",
+"status": "OPEN"
+},
+"029780": {
+"at": "2026-12-04T09:51",
+"change": -2.8,
+"prevClose": null,
+"price": 41700.0,
+"src": "naver",
+"status": "OPEN"
+},
+"030000": {
+"at": "2026-12-04T09:51",
+"change": -2.35,
 "prevClose": null,
 "price": 19140.0,
 "src": "naver",
-"status": "PREOPEN"
-},
-"026960": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
-"prevClose": null,
-"price": 25450.0,
-"src": "naver",
-"status": "PREOPEN"
-},
-"028050": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
-"prevClose": null,
-"price": 65700.0,
-"src": "naver",
-"status": "PREOPEN"
-},
-"028260": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
-"prevClose": null,
-"price": 303000.0,
-"src": "naver",
-"status": "PREOPEN"
-},
-"028300": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
-"prevClose": null,
-"price": 30200.0,
-"src": "naver",
-"status": "PREOPEN"
-},
-"028670": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
-"prevClose": null,
-"price": 5360.0,
-"src": "naver",
-"status": "PREOPEN"
-},
-"029780": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
-"prevClose": null,
-"price": 42900.0,
-"src": "naver",
-"status": "PREOPEN"
-},
-"030000": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
-"prevClose": null,
-"price": 19600.0,
-"src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "030200": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.91,
 "prevClose": null,
-"price": 44000.0,
+"price": 44400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "030530": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -4.47,
 "prevClose": null,
-"price": 31350.0,
+"price": 29950.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "031210": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.73,
 "prevClose": null,
-"price": 39000.0,
+"price": 38325.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "031980": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 6.53,
 "prevClose": null,
-"price": 150100.0,
+"price": 159900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "032640": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.62,
 "prevClose": null,
-"price": 14620.0,
+"price": 14530.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "032820": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.41,
 "prevClose": null,
-"price": 9700.0,
+"price": 9660.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "032830": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.79,
 "prevClose": null,
-"price": 280000.0,
+"price": 285000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "033780": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.89,
 "prevClose": null,
-"price": 168800.0,
+"price": 167300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "034020": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -3.29,
 "prevClose": null,
-"price": 54700.0,
+"price": 52900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "034220": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -4.28,
 "prevClose": null,
-"price": 7240.0,
+"price": 6930.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "034730": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 5.79,
 "prevClose": null,
-"price": 570000.0,
+"price": 603000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "035250": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.27,
 "prevClose": null,
-"price": 13680.0,
+"price": 13370.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "035420": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.53,
 "prevClose": null,
-"price": 169600.0,
+"price": 168700.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "035720": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.89,
 "prevClose": null,
-"price": 31750.0,
+"price": 31150.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "035900": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.52,
 "prevClose": null,
-"price": 49400.0,
+"price": 48650.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "036460": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.7,
 "prevClose": null,
-"price": 35550.0,
+"price": 35300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "036570": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.11,
 "prevClose": null,
-"price": 188600.0,
+"price": 186500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "036930": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.81,
 "prevClose": null,
-"price": 171400.0,
+"price": 174500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "039030": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 2.4,
 "prevClose": null,
-"price": 333000.0,
+"price": 341000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "039490": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.66,
 "prevClose": null,
-"price": 241000.0,
+"price": 237000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "041510": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.87,
 "prevClose": null,
-"price": 97500.0,
+"price": 94700.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "042660": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.3,
 "prevClose": null,
-"price": 52200.0,
+"price": 51000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "042700": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 2.29,
 "prevClose": null,
-"price": 183200.0,
+"price": 187400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "043260": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.41,
 "prevClose": null,
-"price": 23000.0,
+"price": 22675.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "047040": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.21,
 "prevClose": null,
-"price": 12350.0,
+"price": 12200.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "047050": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 3.35,
 "prevClose": null,
-"price": 50800.0,
+"price": 52500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "047810": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.14,
 "prevClose": null,
-"price": 114200.0,
+"price": 112900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "051600": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.11,
 "prevClose": null,
-"price": 36100.0,
+"price": 35700.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "051900": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.82,
 "prevClose": null,
-"price": 247500.0,
+"price": 243000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "051910": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.43,
 "prevClose": null,
-"price": 232000.0,
+"price": 231000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "052690": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.22,
 "prevClose": null,
-"price": 81700.0,
+"price": 80700.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "053800": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 4.28,
 "prevClose": null,
-"price": 173000.0,
+"price": 180400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "055550": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.48,
 "prevClose": null,
-"price": 87900.0,
+"price": 86600.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "058470": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 3.02,
 "prevClose": null,
-"price": 56300.0,
+"price": 58000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "058610": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -5.54,
 "prevClose": null,
-"price": 99200.0,
+"price": 93700.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "062040": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.34,
 "prevClose": null,
-"price": 149300.0,
+"price": 145800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "064350": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -3.05,
 "prevClose": null,
-"price": 75500.0,
+"price": 73200.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "064400": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.98,
 "prevClose": null,
-"price": 90800.0,
+"price": 89000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "064760": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 2.39,
 "prevClose": null,
-"price": 188200.0,
+"price": 192700.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "066570": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.77,
 "prevClose": null,
-"price": 164000.0,
+"price": 161100.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "066970": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.8,
 "prevClose": null,
-"price": 72200.0,
+"price": 73500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "067310": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 3.11,
 "prevClose": null,
-"price": 25700.0,
+"price": 26500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "068270": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.37,
 "prevClose": null,
-"price": 219000.0,
+"price": 216000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "068760": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.55,
 "prevClose": null,
-"price": 41900.0,
+"price": 41250.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "069500": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 3.12,
 "prevClose": null,
-"price": 86900.0,
+"price": 89615.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "069960": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
-"prevClose": null,
-"price": 84200.0,
-"src": "naver",
-"status": "PREOPEN"
-},
-"071050": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
-"prevClose": null,
-"price": 161300.0,
-"src": "naver",
-"status": "PREOPEN"
-},
-"078930": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.78,
 "prevClose": null,
 "price": 82700.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
+},
+"071050": {
+"at": "2026-12-04T09:51",
+"change": -0.25,
+"prevClose": null,
+"price": 160900.0,
+"src": "naver",
+"status": "OPEN"
+},
+"078930": {
+"at": "2026-12-04T09:51",
+"change": -1.93,
+"prevClose": null,
+"price": 81100.0,
+"src": "naver",
+"status": "OPEN"
 },
 "079550": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -4.29,
 "prevClose": null,
-"price": 490000.0,
+"price": 469000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "080220": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 3.76,
 "prevClose": null,
-"price": 58500.0,
+"price": 60700.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "081660": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.15,
 "prevClose": null,
-"price": 32500.0,
+"price": 32450.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "082740": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -3.48,
 "prevClose": null,
-"price": 28700.0,
+"price": 27700.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "084370": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.68,
 "prevClose": null,
-"price": 87700.0,
+"price": 88300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "085620": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.19,
 "prevClose": null,
-"price": 25150.0,
+"price": 25450.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "086280": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.95,
 "prevClose": null,
-"price": 211500.0,
+"price": 209500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "086520": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.13,
 "prevClose": null,
-"price": 75000.0,
+"price": 75100.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "086790": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.49,
 "prevClose": null,
-"price": 121900.0,
+"price": 122500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "087010": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.56,
 "prevClose": null,
-"price": 97600.0,
+"price": 95100.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "088350": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.51,
 "prevClose": null,
-"price": 3970.0,
+"price": 3910.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "088980": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.41,
 "prevClose": null,
-"price": 9650.0,
+"price": 9690.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "089860": {
-"at": "2026-12-04T08:59",
+"at": "2026-12-04T09:51",
 "change": 0.0,
 "prevClose": null,
 "price": 57800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "090430": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.56,
 "prevClose": null,
-"price": 141600.0,
+"price": 140800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "095340": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.78,
 "prevClose": null,
-"price": 140200.0,
+"price": 141300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "095610": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 8.53,
 "prevClose": null,
-"price": 96100.0,
+"price": 104300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "096770": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.91,
 "prevClose": null,
-"price": 99100.0,
+"price": 98200.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "097950": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.22,
 "prevClose": null,
-"price": 188200.0,
+"price": 185900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "098460": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.18,
 "prevClose": null,
-"price": 27550.0,
+"price": 27600.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "102110": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 3.07,
 "prevClose": null,
-"price": 86695.0,
+"price": 89355.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "103590": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.01,
 "prevClose": null,
-"price": 69100.0,
+"price": 68400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "105560": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.73,
 "prevClose": null,
-"price": 150500.0,
+"price": 147900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "108490": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -5.97,
 "prevClose": null,
-"price": 301500.0,
+"price": 283500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "111770": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.41,
 "prevClose": null,
-"price": 70500.0,
+"price": 68800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "112610": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.59,
 "prevClose": null,
-"price": 46250.0,
+"price": 45050.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "128940": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.2,
 "prevClose": null,
-"price": 491500.0,
+"price": 490500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "131290": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 5.79,
 "prevClose": null,
-"price": 179600.0,
+"price": 190000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "138040": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -3.71,
 "prevClose": null,
-"price": 134800.0,
+"price": 129800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "138930": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.97,
 "prevClose": null,
-"price": 13370.0,
+"price": 13240.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "139130": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.85,
 "prevClose": null,
-"price": 16430.0,
+"price": 16290.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "139480": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.06,
 "prevClose": null,
-"price": 66000.0,
+"price": 65300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "140410": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 3.4,
 "prevClose": null,
-"price": 64700.0,
+"price": 66900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "141080": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.59,
 "prevClose": null,
-"price": 69300.0,
+"price": 68200.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "145020": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.22,
 "prevClose": null,
-"price": 202500.0,
+"price": 198000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "161390": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.7,
 "prevClose": null,
-"price": 57000.0,
+"price": 56600.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "161890": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.49,
 "prevClose": null,
-"price": 141500.0,
+"price": 140800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "175330": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -3.08,
 "prevClose": null,
-"price": 24350.0,
+"price": 23600.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "178320": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -4.36,
 "prevClose": null,
-"price": 34400.0,
+"price": 32900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "180640": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -8.05,
 "prevClose": null,
-"price": 267000.0,
+"price": 245500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "181710": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.49,
 "prevClose": null,
-"price": 67300.0,
+"price": 66300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "192820": {
-"at": "2026-12-04T08:59",
+"at": "2026-12-04T09:51",
 "change": 0.0,
 "prevClose": null,
 "price": 334500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "196170": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.17,
 "prevClose": null,
-"price": 193600.0,
+"price": 189400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "204320": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.43,
 "prevClose": null,
-"price": 38450.0,
+"price": 37900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "207940": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.61,
 "prevClose": null,
-"price": 1308000.0,
+"price": 1300000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "214150": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.53,
 "prevClose": null,
-"price": 23700.0,
+"price": 23100.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "214450": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.2,
 "prevClose": null,
-"price": 273000.0,
+"price": 267000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "218410": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -3.5,
 "prevClose": null,
-"price": 74300.0,
+"price": 71700.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "222800": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.04,
 "prevClose": null,
-"price": 124500.0,
+"price": 125800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "226950": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 2.99,
 "prevClose": null,
-"price": 113900.0,
+"price": 117300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "237690": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.91,
 "prevClose": null,
-"price": 83600.0,
+"price": 82000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "240810": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 2.18,
 "prevClose": null,
-"price": 78100.0,
+"price": 79800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "241560": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.42,
 "prevClose": null,
-"price": 49350.0,
+"price": 48650.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "247540": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.1,
 "prevClose": null,
-"price": 95400.0,
+"price": 95300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "251270": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.74,
 "prevClose": null,
-"price": 31550.0,
+"price": 31000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "257720": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.95,
 "prevClose": null,
-"price": 31700.0,
+"price": 31400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "259960": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.72,
 "prevClose": null,
-"price": 197700.0,
+"price": 194300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "263750": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.22,
 "prevClose": null,
-"price": 32700.0,
+"price": 32300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "267250": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.94,
 "prevClose": null,
-"price": 134000.0,
+"price": 131400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "267260": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.01,
 "prevClose": null,
-"price": 592000.0,
+"price": 586000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "267270": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -3.17,
 "prevClose": null,
-"price": 88400.0,
+"price": 85600.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "271560": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.05,
 "prevClose": null,
-"price": 113800.0,
+"price": 112600.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "272210": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.61,
 "prevClose": null,
-"price": 68400.0,
+"price": 67300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "277810": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -9.06,
 "prevClose": null,
-"price": 596000.0,
+"price": 542000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "278470": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.16,
 "prevClose": null,
-"price": 315500.0,
+"price": 315000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "279570": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.19,
 "prevClose": null,
-"price": 5190.0,
+"price": 5180.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "281820": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 7.78,
 "prevClose": null,
-"price": 100200.0,
+"price": 108000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "282330": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.07,
 "prevClose": null,
-"price": 131200.0,
+"price": 129800.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "298040": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.33,
 "prevClose": null,
-"price": 2404000.0,
+"price": 2436000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "298380": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 1.16,
 "prevClose": null,
-"price": 47600.0,
+"price": 48150.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "302440": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.2,
 "prevClose": null,
-"price": 38700.0,
+"price": 37850.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "307950": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.33,
 "prevClose": null,
-"price": 415000.0,
+"price": 409500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "310210": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 4.44,
 "prevClose": null,
-"price": 155500.0,
+"price": 162400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "316140": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.35,
 "prevClose": null,
-"price": 31850.0,
+"price": 31100.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "319400": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.03,
 "prevClose": null,
-"price": 19690.0,
+"price": 19290.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "319660": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 2.69,
 "prevClose": null,
-"price": 92800.0,
+"price": 95300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "323410": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.97,
 "prevClose": null,
-"price": 22900.0,
+"price": 22450.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "326030": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.62,
 "prevClose": null,
-"price": 92400.0,
+"price": 90900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "329180": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -2.94,
 "prevClose": null,
-"price": 272500.0,
+"price": 264500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "336260": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -3.19,
 "prevClose": null,
-"price": 32950.0,
+"price": 31900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "347850": {
-"at": "2026-12-04T08:59",
+"at": "2026-12-04T09:51",
 "change": 0.0,
 "prevClose": null,
 "price": 43650.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "352820": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.7,
 "prevClose": null,
-"price": 182000.0,
+"price": 178900.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "353200": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 2.97,
 "prevClose": null,
-"price": 90900.0,
+"price": 93600.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "357780": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 2.05,
 "prevClose": null,
-"price": 268000.0,
+"price": 273500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "360750": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.45,
 "prevClose": null,
-"price": 24240.0,
+"price": 24130.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "373220": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.61,
 "prevClose": null,
-"price": 326500.0,
+"price": 324500.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "375500": {
-"at": "2026-12-04T08:59",
+"at": "2026-12-04T09:51",
 "change": 0.0,
 "prevClose": null,
 "price": 48200.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "377300": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -3.43,
 "prevClose": null,
-"price": 36400.0,
+"price": 35150.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "379800": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -0.46,
 "prevClose": null,
-"price": 21975.0,
+"price": 21875.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "383220": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.33,
 "prevClose": null,
-"price": 61100.0,
+"price": 61300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "402340": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 5.52,
 "prevClose": null,
-"price": 851000.0,
+"price": 898000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "403870": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.33,
 "prevClose": null,
-"price": 45000.0,
+"price": 45150.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "437730": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -9.84,
 "prevClose": null,
-"price": 70100.0,
+"price": 63200.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "440110": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 7.57,
 "prevClose": null,
-"price": 36350.0,
+"price": 39100.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "443060": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.97,
 "prevClose": null,
-"price": 193100.0,
+"price": 189300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "450080": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.97,
 "prevClose": null,
-"price": 31050.0,
+"price": 31350.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "454910": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -3.26,
 "prevClose": null,
-"price": 61400.0,
+"price": 59400.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "457190": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 0.37,
 "prevClose": null,
-"price": 82000.0,
+"price": 82300.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "483650": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": -1.21,
 "prevClose": null,
-"price": 140700.0,
+"price": 139000.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 },
 "489790": {
-"at": "2026-12-04T08:59",
-"change": 0.0,
+"at": "2026-12-04T09:51",
+"change": 11.25,
 "prevClose": null,
-"price": 43100.0,
+"price": 47950.0,
 "src": "naver",
-"status": "PREOPEN"
+"status": "OPEN"
 }
 },
 "US": {
@@ -1878,8 +1878,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.17,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 346.21
+"at": "2026-12-04T09:50+09:00",
+"price": 346.1784
 },
 "prevClose": 350.95,
 "price": 346.85,
@@ -1889,8 +1889,8 @@
 "at": "2026-12-04T06:02+09:00",
 "change": -0.21,
 "ext": {
-"at": "2026-12-04T07:46+09:00",
-"price": 286.069
+"at": "2026-12-04T09:34+09:00",
+"price": 285.99
 },
 "prevClose": 286.2,
 "price": 285.6,
@@ -1922,8 +1922,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 6.06,
 "ext": {
-"at": "2026-12-04T07:52+09:00",
-"price": 249.5
+"at": "2026-12-04T09:05+09:00",
+"price": 249.45
 },
 "prevClose": 235.43,
 "price": 249.7,
@@ -1933,8 +1933,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -2.24,
 "ext": {
-"at": "2026-12-04T08:42+09:00",
-"price": 218.01
+"at": "2026-12-04T09:08+09:00",
+"price": 217.85
 },
 "prevClose": 222.81,
 "price": 217.81,
@@ -1973,8 +1973,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 2.52,
 "ext": {
-"at": "2026-12-04T08:11+09:00",
-"price": 178.8112
+"at": "2026-12-04T08:57+09:00",
+"price": 178.81
 },
 "prevClose": 174.39,
 "price": 178.79,
@@ -2024,8 +2024,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 3.88,
 "ext": {
-"at": "2026-12-04T08:39+09:00",
-"price": 343.4
+"at": "2026-12-04T09:34+09:00",
+"price": 344.0
 },
 "prevClose": 331.23,
 "price": 344.08,
@@ -2035,8 +2035,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 7.14,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 490.0
+"at": "2026-12-04T09:51+09:00",
+"price": 492.4999
 },
 "prevClose": 457.75,
 "price": 490.43,
@@ -2057,8 +2057,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.01,
 "ext": {
-"at": "2026-12-04T07:58+09:00",
-"price": 478.0
+"at": "2026-12-04T08:42+09:00",
+"price": 476.01
 },
 "prevClose": 482.4,
 "price": 477.52,
@@ -2090,8 +2090,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.41,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 258.6505
+"at": "2026-12-04T09:50+09:00",
+"price": 258.68
 },
 "prevClose": 262.47,
 "price": 258.78,
@@ -2112,8 +2112,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 8.28,
 "ext": {
-"at": "2026-12-04T08:59+09:00",
-"price": 122.63
+"at": "2026-12-04T09:51+09:00",
+"price": 123.37
 },
 "prevClose": 111.78,
 "price": 121.04,
@@ -2145,8 +2145,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.27,
 "ext": {
-"at": "2026-12-04T08:21+09:00",
-"price": 83.23
+"at": "2026-12-04T09:43+09:00",
+"price": 82.24
 },
 "prevClose": 81.86,
 "price": 82.08,
@@ -2156,7 +2156,7 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.21,
 "ext": {
-"at": "2026-12-04T08:34+09:00",
+"at": "2026-12-04T08:40+09:00",
 "price": 124.86
 },
 "prevClose": 122.79,
@@ -2167,8 +2167,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -5.1,
 "ext": {
-"at": "2026-12-04T08:42+09:00",
-"price": 399.7458
+"at": "2026-12-04T09:50+09:00",
+"price": 398.6115
 },
 "prevClose": 422.37,
 "price": 400.83,
@@ -2189,8 +2189,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 3.34,
 "ext": {
-"at": "2026-12-04T08:48+09:00",
-"price": 178.37
+"at": "2026-12-04T09:47+09:00",
+"price": 179.5583
 },
 "prevClose": 173.82,
 "price": 179.63,
@@ -2200,8 +2200,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 4.33,
 "ext": {
-"at": "2026-12-04T08:55+09:00",
-"price": 1361.2603
+"at": "2026-12-04T09:26+09:00",
+"price": 1360.0
 },
 "prevClose": 1311.45,
 "price": 1368.22,
@@ -2211,8 +2211,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 5.09,
 "ext": {
-"at": "2026-12-04T08:33+09:00",
-"price": 35.8
+"at": "2026-12-04T09:12+09:00",
+"price": 35.65
 },
 "prevClose": 33.96,
 "price": 35.69,
@@ -2222,8 +2222,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.09,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 343.166
+"at": "2026-12-04T09:50+09:00",
+"price": 344.8
 },
 "prevClose": 340.36,
 "price": 344.08,
@@ -2233,8 +2233,8 @@
 "at": "2026-12-04T06:01+09:00",
 "change": -2.3,
 "ext": {
-"at": "2026-12-04T08:27+09:00",
-"price": 313.5
+"at": "2026-12-04T08:43+09:00",
+"price": 313.06
 },
 "prevClose": 320.43,
 "price": 313.06,
@@ -2266,8 +2266,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 2.01,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 37.0
+"at": "2026-12-04T09:24+09:00",
+"price": 37.0748
 },
 "prevClose": 36.31,
 "price": 37.04,
@@ -2277,8 +2277,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.39,
 "ext": {
-"at": "2026-12-04T08:37+09:00",
-"price": 173.26
+"at": "2026-12-04T09:37+09:00",
+"price": 173.03
 },
 "prevClose": 172.9,
 "price": 173.57,
@@ -2288,8 +2288,8 @@
 "at": "2026-12-04T06:02+09:00",
 "change": -1.11,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 87.15
+"at": "2026-12-04T09:45+09:00",
+"price": 87.2
 },
 "prevClose": 88.24,
 "price": 87.26,
@@ -2299,8 +2299,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -2.08,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 47.55
+"at": "2026-12-04T09:48+09:00",
+"price": 47.58
 },
 "prevClose": 48.5,
 "price": 47.49,
@@ -2350,8 +2350,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.62,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 226.9956
+"at": "2026-12-04T09:50+09:00",
+"price": 228.5122
 },
 "prevClose": 225.79,
 "price": 227.18,
@@ -2361,8 +2361,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.7,
 "ext": {
-"at": "2026-12-04T08:24+09:00",
-"price": 76.38
+"at": "2026-12-04T08:07+09:00",
+"price": 76.59
 },
 "prevClose": 74.55,
 "price": 75.82,
@@ -2383,8 +2383,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.79,
 "ext": {
-"at": "2026-12-04T08:34+09:00",
-"price": 1155.5
+"at": "2026-12-04T09:00+09:00",
+"price": 1159.0
 },
 "prevClose": 1167.61,
 "price": 1158.36,
@@ -2405,8 +2405,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.08,
 "ext": {
-"at": "2026-12-04T07:38+09:00",
-"price": 63.05
+"at": "2026-12-04T09:10+09:00",
+"price": 62.75
 },
 "prevClose": 63.08,
 "price": 63.13,
@@ -2416,8 +2416,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 2.21,
 "ext": {
-"at": "2026-12-04T07:24+09:00",
-"price": 43.99
+"at": "2026-12-04T08:47+09:00",
+"price": 43.5353
 },
 "prevClose": 43.04,
 "price": 43.99,
@@ -2449,8 +2449,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.96,
 "ext": {
-"at": "2026-12-04T08:17+09:00",
-"price": 44.15
+"at": "2026-12-04T09:33+09:00",
+"price": 44.2
 },
 "prevClose": 44.96,
 "price": 44.08,
@@ -2460,8 +2460,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.02,
 "ext": {
-"at": "2026-12-04T07:34+09:00",
-"price": 44.1
+"at": "2026-12-04T08:56+09:00",
+"price": 44.05
 },
 "prevClose": 44.09,
 "price": 44.1,
@@ -2482,7 +2482,7 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.61,
 "ext": {
-"at": "2026-12-04T08:18+09:00",
+"at": "2026-12-04T07:41+09:00",
 "price": 78.46
 },
 "prevClose": 78.94,
@@ -2493,8 +2493,8 @@
 "at": "2026-12-04T06:03+09:00",
 "change": 1.27,
 "ext": {
-"at": "2026-12-04T06:29+09:00",
-"price": 124.05
+"at": "2026-12-04T09:41+09:00",
+"price": 123.8
 },
 "prevClose": 122.49,
 "price": 124.05,
@@ -2504,8 +2504,8 @@
 "at": "2026-12-04T06:02+09:00",
 "change": -1.3,
 "ext": {
-"at": "2026-12-04T08:28+09:00",
-"price": 118.5
+"at": "2026-12-04T09:07+09:00",
+"price": 117.5
 },
 "prevClose": 119.17,
 "price": 117.62,
@@ -2526,8 +2526,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.7,
 "ext": {
-"at": "2026-12-04T08:53+09:00",
-"price": 597.8304
+"at": "2026-12-04T09:06+09:00",
+"price": 596.12
 },
 "prevClose": 586.16,
 "price": 596.11,
@@ -2548,8 +2548,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.68,
 "ext": {
-"at": "2026-12-04T08:30+09:00",
-"price": 29.3701
+"at": "2026-12-04T08:59+09:00",
+"price": 29.3507
 },
 "prevClose": 29.2,
 "price": 29.4,
@@ -2570,8 +2570,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.9,
 "ext": {
-"at": "2026-12-04T08:45+09:00",
-"price": 260.99
+"at": "2026-12-04T09:05+09:00",
+"price": 260.21
 },
 "prevClose": 261.14,
 "price": 263.5,
@@ -2614,8 +2614,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.5,
 "ext": {
-"at": "2026-12-04T07:59+09:00",
-"price": 24.7149
+"at": "2026-12-04T08:51+09:00",
+"price": 24.8665
 },
 "prevClose": 25.29,
 "price": 24.91,
@@ -2669,8 +2669,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.87,
 "ext": {
-"at": "2026-12-04T07:05+09:00",
-"price": 179.8
+"at": "2026-12-04T08:29+09:00",
+"price": 179.1582
 },
 "prevClose": 182.88,
 "price": 179.46,
@@ -2735,8 +2735,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -4.93,
 "ext": {
-"at": "2026-12-04T08:57+09:00",
-"price": 181.78
+"at": "2026-12-04T09:46+09:00",
+"price": 182.0
 },
 "prevClose": 192.37,
 "price": 182.88,
@@ -2746,8 +2746,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 13.53,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 274.08
+"at": "2026-12-04T09:50+09:00",
+"price": 274.67
 },
 "prevClose": 239.25,
 "price": 271.62,
@@ -2757,8 +2757,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 7.51,
 "ext": {
-"at": "2026-12-04T08:48+09:00",
-"price": 108.7
+"at": "2026-12-04T09:44+09:00",
+"price": 108.99
 },
 "prevClose": 101.44,
 "price": 109.06,
@@ -2768,8 +2768,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.19,
 "ext": {
-"at": "2026-12-04T08:05+09:00",
-"price": 52.375
+"at": "2026-12-04T09:50+09:00",
+"price": 52.8074
 },
 "prevClose": 52.58,
 "price": 52.68,
@@ -2808,8 +2808,8 @@
 "at": "2026-12-04T06:03+09:00",
 "change": -1.55,
 "ext": {
-"at": "2026-12-04T08:22+09:00",
-"price": 212.26
+"at": "2026-12-04T09:11+09:00",
+"price": 212.31
 },
 "prevClose": 215.67,
 "price": 212.33,
@@ -2826,8 +2826,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.56,
 "ext": {
-"at": "2026-12-04T07:37+09:00",
-"price": 83.4757
+"at": "2026-12-04T09:38+09:00",
+"price": 83.88
 },
 "prevClose": 82.71,
 "price": 84.0,
@@ -2859,8 +2859,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.35,
 "ext": {
-"at": "2026-12-04T08:36+09:00",
-"price": 190.5
+"at": "2026-12-04T09:24+09:00",
+"price": 190.398
 },
 "prevClose": 188.0,
 "price": 190.53,
@@ -2881,8 +2881,8 @@
 "at": "2026-12-04T06:04+09:00",
 "change": 5.33,
 "ext": {
-"at": "2026-12-04T08:57+09:00",
-"price": 380.9944
+"at": "2026-12-04T09:50+09:00",
+"price": 382.967
 },
 "prevClose": 357.15,
 "price": 376.18,
@@ -2899,8 +2899,8 @@
 "at": "2026-12-04T06:03+09:00",
 "change": -0.13,
 "ext": {
-"at": "2026-12-04T08:21+09:00",
-"price": 230.026
+"at": "2026-12-04T06:52+09:00",
+"price": 228.38
 },
 "prevClose": 228.68,
 "price": 228.38,
@@ -2910,8 +2910,8 @@
 "at": "2026-12-04T06:02+09:00",
 "change": -1.07,
 "ext": {
-"at": "2026-12-04T08:34+09:00",
-"price": 129.88
+"at": "2026-12-04T09:31+09:00",
+"price": 129.68
 },
 "prevClose": 131.35,
 "price": 129.95,
@@ -2950,8 +2950,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.52,
 "ext": {
-"at": "2026-12-04T08:05+09:00",
-"price": 107.25
+"at": "2026-12-04T09:01+09:00",
+"price": 107.2756
 },
 "prevClose": 109.05,
 "price": 107.39,
@@ -2983,8 +2983,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.01,
 "ext": {
-"at": "2026-12-04T08:25+09:00",
-"price": 168.488
+"at": "2026-12-04T07:05+09:00",
+"price": 169.5
 },
 "prevClose": 167.8,
 "price": 169.5,
@@ -3052,8 +3052,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.11,
 "ext": {
-"at": "2026-12-04T08:16+09:00",
-"price": 356.14
+"at": "2026-12-04T08:50+09:00",
+"price": 358.48
 },
 "prevClose": 352.11,
 "price": 356.01,
@@ -3074,8 +3074,8 @@
 "at": "2026-12-04T06:01+09:00",
 "change": -1.31,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 11.2995
+"at": "2026-12-04T09:51+09:00",
+"price": 11.3
 },
 "prevClose": 11.47,
 "price": 11.32,
@@ -3103,7 +3103,7 @@
 "at": "2026-12-04T06:01+09:00",
 "change": 1.38,
 "ext": {
-"at": "2026-12-04T08:03+09:00",
+"at": "2026-12-04T09:35+09:00",
 "price": 53.75
 },
 "prevClose": 53.09,
@@ -3125,8 +3125,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 11.32,
 "ext": {
-"at": "2026-12-04T08:57+09:00",
-"price": 165.907
+"at": "2026-12-04T09:51+09:00",
+"price": 165.8501
 },
 "prevClose": 147.84,
 "price": 164.58,
@@ -3158,7 +3158,7 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 2.7,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
+"at": "2026-12-04T09:50+09:00",
 "price": 844.355
 },
 "prevClose": 819.28,
@@ -3180,8 +3180,8 @@
 "at": "2026-12-04T06:03+09:00",
 "change": 3.37,
 "ext": {
-"at": "2026-12-04T08:49+09:00",
-"price": 119.67
+"at": "2026-12-04T09:47+09:00",
+"price": 119.8913
 },
 "prevClose": 115.73,
 "price": 119.63,
@@ -3202,8 +3202,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.26,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 287.5
+"at": "2026-12-04T09:50+09:00",
+"price": 288.0
 },
 "prevClose": 288.49,
 "price": 287.74,
@@ -3213,8 +3213,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.03,
 "ext": {
-"at": "2026-12-04T08:57+09:00",
-"price": 291.3
+"at": "2026-12-04T09:50+09:00",
+"price": 291.66
 },
 "prevClose": 291.63,
 "price": 291.71,
@@ -3235,8 +3235,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.52,
 "ext": {
-"at": "2026-12-04T08:13+09:00",
-"price": 842.5
+"at": "2026-12-04T09:09+09:00",
+"price": 842.0
 },
 "prevClose": 846.95,
 "price": 842.57,
@@ -3245,6 +3245,10 @@
 "GSK": {
 "at": "2026-12-04T06:00+09:00",
 "change": 1.48,
+"ext": {
+"at": "2026-12-04T09:20+09:00",
+"price": 51.33
+},
 "prevClose": 50.6,
 "price": 51.35,
 "src": "yahoo"
@@ -3311,8 +3315,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 3.27,
 "ext": {
-"at": "2026-12-04T07:12+09:00",
-"price": 172.26
+"at": "2026-12-04T09:09+09:00",
+"price": 173.2405
 },
 "prevClose": 166.8,
 "price": 172.26,
@@ -3322,8 +3326,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -2.94,
 "ext": {
-"at": "2026-12-04T08:59+09:00",
-"price": 73.7
+"at": "2026-12-04T09:48+09:00",
+"price": 73.9677
 },
 "prevClose": 75.42,
 "price": 73.2,
@@ -3333,8 +3337,8 @@
 "at": "2026-12-04T06:03+09:00",
 "change": 4.08,
 "ext": {
-"at": "2026-12-04T08:36+09:00",
-"price": 48.25
+"at": "2026-12-04T09:50+09:00",
+"price": 48.2
 },
 "prevClose": 46.13,
 "price": 48.01,
@@ -3344,8 +3348,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.24,
 "ext": {
-"at": "2026-12-04T07:26+09:00",
-"price": 83.76
+"at": "2026-12-04T09:00+09:00",
+"price": 83.6862
 },
 "prevClose": 83.96,
 "price": 83.76,
@@ -3388,8 +3392,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 8.71,
 "ext": {
-"at": "2026-12-04T08:33+09:00",
-"price": 274.6
+"at": "2026-12-04T09:36+09:00",
+"price": 274.9
 },
 "prevClose": 252.66,
 "price": 274.67,
@@ -3450,8 +3454,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 4.23,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 62.78
+"at": "2026-12-04T09:51+09:00",
+"price": 63.0
 },
 "prevClose": 60.5,
 "price": 63.06,
@@ -3461,8 +3465,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.45,
 "ext": {
-"at": "2026-12-04T08:27+09:00",
-"price": 272.72
+"at": "2026-12-04T09:03+09:00",
+"price": 272.8292
 },
 "prevClose": 276.53,
 "price": 272.51,
@@ -3483,8 +3487,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -2.99,
 "ext": {
-"at": "2026-12-04T07:13+09:00",
-"price": 7.16
+"at": "2026-12-04T09:20+09:00",
+"price": 7.14
 },
 "prevClose": 7.35,
 "price": 7.13,
@@ -3516,8 +3520,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.18,
 "ext": {
-"at": "2026-12-04T08:48+09:00",
-"price": 263.8186
+"at": "2026-12-04T08:59+09:00",
+"price": 264.26
 },
 "prevClose": 267.53,
 "price": 264.38,
@@ -3549,8 +3553,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.39,
 "ext": {
-"at": "2026-12-04T07:38+09:00",
-"price": 25.45
+"at": "2026-12-04T09:43+09:00",
+"price": 25.41
 },
 "prevClose": 25.55,
 "price": 25.45,
@@ -3571,8 +3575,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 4.99,
 "ext": {
-"at": "2026-12-04T08:44+09:00",
-"price": 155.0
+"at": "2026-12-04T09:18+09:00",
+"price": 153.66
 },
 "prevClose": 146.96,
 "price": 154.29,
@@ -3582,8 +3586,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.27,
 "ext": {
-"at": "2026-12-04T08:45+09:00",
-"price": 109.56
+"at": "2026-12-04T09:28+09:00",
+"price": 109.65
 },
 "prevClose": 109.27,
 "price": 109.56,
@@ -3593,8 +3597,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.16,
 "ext": {
-"at": "2026-12-04T08:21+09:00",
-"price": 33.0
+"at": "2026-12-04T09:19+09:00",
+"price": 32.8112
 },
 "prevClose": 33.5,
 "price": 33.11,
@@ -3604,8 +3608,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.29,
 "ext": {
-"at": "2026-12-04T08:48+09:00",
-"price": 94.85
+"at": "2026-12-04T09:31+09:00",
+"price": 94.8
 },
 "prevClose": 94.58,
 "price": 94.85,
@@ -3626,8 +3630,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 4.31,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 618.599
+"at": "2026-12-04T09:51+09:00",
+"price": 620.82
 },
 "prevClose": 587.32,
 "price": 612.64,
@@ -3637,8 +3641,8 @@
 "at": "2026-12-04T06:03+09:00",
 "change": -1.39,
 "ext": {
-"at": "2026-12-04T08:57+09:00",
-"price": 1391.061
+"at": "2026-12-04T09:50+09:00",
+"price": 1390.94
 },
 "prevClose": 1410.55,
 "price": 1390.95,
@@ -3659,8 +3663,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.79,
 "ext": {
-"at": "2026-12-04T06:18+09:00",
-"price": 323.51
+"at": "2026-12-04T09:27+09:00",
+"price": 324.0
 },
 "prevClose": 326.09,
 "price": 323.51,
@@ -3681,8 +3685,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 5.94,
 "ext": {
-"at": "2026-12-04T08:57+09:00",
-"price": 211.0
+"at": "2026-12-04T09:49+09:00",
+"price": 211.41
 },
 "prevClose": 199.11,
 "price": 210.94,
@@ -3783,8 +3787,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.81,
 "ext": {
-"at": "2026-12-04T07:57+09:00",
-"price": 1488.0
+"at": "2026-12-04T09:05+09:00",
+"price": 1491.995
 },
 "prevClose": 1524.04,
 "price": 1496.49,
@@ -3805,8 +3809,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -2.91,
 "ext": {
-"at": "2026-12-04T08:55+09:00",
-"price": 627.4259
+"at": "2026-12-04T09:51+09:00",
+"price": 628.2968
 },
 "prevClose": 646.3,
 "price": 627.51,
@@ -3856,8 +3860,8 @@
 "at": "2026-12-04T06:02+09:00",
 "change": -0.27,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 77.0094
+"at": "2026-12-04T09:17+09:00",
+"price": 77.1
 },
 "prevClose": 77.34,
 "price": 77.13,
@@ -3889,8 +3893,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 6.31,
 "ext": {
-"at": "2026-12-04T08:31+09:00",
-"price": 1458.5504
+"at": "2026-12-04T09:14+09:00",
+"price": 1447.4082
 },
 "prevClose": 1371.6,
 "price": 1458.09,
@@ -3900,8 +3904,8 @@
 "at": "2026-12-04T06:03+09:00",
 "change": 0.02,
 "ext": {
-"at": "2026-12-04T07:32+09:00",
-"price": 142.75
+"at": "2026-12-04T08:42+09:00",
+"price": 142.961
 },
 "prevClose": 142.72,
 "price": 142.75,
@@ -3911,8 +3915,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -2.66,
 "ext": {
-"at": "2026-12-04T08:46+09:00",
-"price": 241.7892
+"at": "2026-12-04T09:47+09:00",
+"price": 241.5
 },
 "prevClose": 252.67,
 "price": 245.96,
@@ -3933,8 +3937,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 4.89,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 162.54
+"at": "2026-12-04T09:51+09:00",
+"price": 162.9
 },
 "prevClose": 153.92,
 "price": 161.45,
@@ -3955,8 +3959,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.98,
 "ext": {
-"at": "2026-12-04T08:55+09:00",
-"price": 467.1509
+"at": "2026-12-04T09:50+09:00",
+"price": 466.8601
 },
 "prevClose": 476.54,
 "price": 467.11,
@@ -3977,8 +3981,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -15.49,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 72.1903
+"at": "2026-12-04T09:51+09:00",
+"price": 72.3723
 },
 "prevClose": 83.97,
 "price": 70.96,
@@ -3988,8 +3992,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 5.78,
 "ext": {
-"at": "2026-12-04T08:59+09:00",
-"price": 769.1
+"at": "2026-12-04T09:51+09:00",
+"price": 775.45
 },
 "prevClose": 719.51,
 "price": 761.1,
@@ -4021,7 +4025,7 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.03,
 "ext": {
-"at": "2026-12-04T08:06+09:00",
+"at": "2026-12-04T09:21+09:00",
 "price": 87.36
 },
 "prevClose": 87.47,
@@ -4032,8 +4036,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 2.38,
 "ext": {
-"at": "2026-12-04T08:44+09:00",
-"price": 110.82
+"at": "2026-12-04T09:49+09:00",
+"price": 111.4743
 },
 "prevClose": 108.26,
 "price": 110.84,
@@ -4043,8 +4047,8 @@
 "at": "2026-12-04T06:03+09:00",
 "change": 13.23,
 "ext": {
-"at": "2026-12-04T08:57+09:00",
-"price": 375.8185
+"at": "2026-12-04T09:48+09:00",
+"price": 375.0
 },
 "prevClose": 329.98,
 "price": 373.65,
@@ -4054,8 +4058,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.7,
 "ext": {
-"at": "2026-12-04T08:57+09:00",
-"price": 59.5723
+"at": "2026-12-04T09:48+09:00",
+"price": 59.5458
 },
 "prevClose": 60.2,
 "price": 59.78,
@@ -4076,8 +4080,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.72,
 "ext": {
-"at": "2026-12-04T08:36+09:00",
-"price": 35.97
+"at": "2026-12-04T09:50+09:00",
+"price": 35.9848
 },
 "prevClose": 35.46,
 "price": 36.07,
@@ -4098,8 +4102,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -2.54,
 "ext": {
-"at": "2026-12-04T08:56+09:00",
-"price": 87.77
+"at": "2026-12-04T09:50+09:00",
+"price": 87.61
 },
 "prevClose": 90.04,
 "price": 87.75,
@@ -4109,8 +4113,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.02,
 "ext": {
-"at": "2026-12-04T06:07+09:00",
-"price": 338.2
+"at": "2026-12-04T09:10+09:00",
+"price": 340.0
 },
 "prevClose": 338.26,
 "price": 338.2,
@@ -4127,8 +4131,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -2.72,
 "ext": {
-"at": "2026-12-04T08:42+09:00",
-"price": 12.155
+"at": "2026-12-04T09:48+09:00",
+"price": 12.1549
 },
 "prevClose": 12.5,
 "price": 12.16,
@@ -4149,8 +4153,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.76,
 "ext": {
-"at": "2026-12-04T08:59+09:00",
-"price": 149.81
+"at": "2026-12-04T09:51+09:00",
+"price": 149.72
 },
 "prevClose": 151.72,
 "price": 150.57,
@@ -4160,7 +4164,7 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.9,
 "ext": {
-"at": "2026-12-04T08:38+09:00",
+"at": "2026-12-04T09:32+09:00",
 "price": 41.55
 },
 "prevClose": 41.21,
@@ -4222,8 +4226,8 @@
 "at": "2026-12-04T06:03+09:00",
 "change": 0.47,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 108.0
+"at": "2026-12-04T09:51+09:00",
+"price": 108.4058
 },
 "prevClose": 107.19,
 "price": 107.69,
@@ -4233,8 +4237,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -2.4,
 "ext": {
-"at": "2026-12-04T07:19+09:00",
-"price": 90.85
+"at": "2026-12-04T09:24+09:00",
+"price": 90.7248
 },
 "prevClose": 93.08,
 "price": 90.85,
@@ -4255,8 +4259,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 14.17,
 "ext": {
-"at": "2026-12-04T08:59+09:00",
-"price": 466.01
+"at": "2026-12-04T09:50+09:00",
+"price": 467.0205
 },
 "prevClose": 404.58,
 "price": 461.91,
@@ -4266,8 +4270,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.9,
 "ext": {
-"at": "2026-12-04T08:52+09:00",
-"price": 16.5493
+"at": "2026-12-04T09:22+09:00",
+"price": 16.49
 },
 "prevClose": 16.8,
 "price": 16.48,
@@ -4288,8 +4292,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.0,
 "ext": {
-"at": "2026-12-04T08:08+09:00",
-"price": 14.74
+"at": "2026-12-04T08:51+09:00",
+"price": 14.64
 },
 "prevClose": 14.64,
 "price": 14.64,
@@ -4299,8 +4303,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.78,
 "ext": {
-"at": "2026-12-04T08:38+09:00",
-"price": 85.0625
+"at": "2026-12-04T09:33+09:00",
+"price": 85.19
 },
 "prevClose": 86.88,
 "price": 85.33,
@@ -4310,8 +4314,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.32,
 "ext": {
-"at": "2026-12-04T08:23+09:00",
-"price": 139.6138
+"at": "2026-12-04T09:07+09:00",
+"price": 140.1236
 },
 "prevClose": 141.37,
 "price": 139.51,
@@ -4321,8 +4325,8 @@
 "at": "2026-12-04T06:02+09:00",
 "change": -1.01,
 "ext": {
-"at": "2026-12-04T08:25+09:00",
-"price": 28.2802
+"at": "2026-12-04T09:47+09:00",
+"price": 28.3178
 },
 "prevClose": 28.61,
 "price": 28.32,
@@ -4332,8 +4336,8 @@
 "at": "2026-12-04T06:03+09:00",
 "change": 0.48,
 "ext": {
-"at": "2026-12-04T08:08+09:00",
-"price": 175.086
+"at": "2026-12-04T09:08+09:00",
+"price": 174.99
 },
 "prevClose": 174.32,
 "price": 175.15,
@@ -4376,8 +4380,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.13,
 "ext": {
-"at": "2026-12-04T08:51+09:00",
-"price": 181.58
+"at": "2026-12-04T09:45+09:00",
+"price": 181.9799
 },
 "prevClose": 183.84,
 "price": 181.77,
@@ -4431,8 +4435,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.08,
 "ext": {
-"at": "2026-12-04T07:16+09:00",
-"price": 694.06
+"at": "2026-12-04T09:49+09:00",
+"price": 691.7863
 },
 "prevClose": 679.75,
 "price": 680.28,
@@ -4442,8 +4446,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 2.02,
 "ext": {
-"at": "2026-12-04T08:31+09:00",
-"price": 167.8469
+"at": "2026-12-04T09:21+09:00",
+"price": 167.5022
 },
 "prevClose": 165.68,
 "price": 169.03,
@@ -4464,8 +4468,8 @@
 "at": "2026-12-04T06:02+09:00",
 "change": 0.74,
 "ext": {
-"at": "2026-12-04T07:30+09:00",
-"price": 332.9395
+"at": "2026-12-04T09:15+09:00",
+"price": 332.84
 },
 "prevClose": 330.65,
 "price": 333.1,
@@ -4508,8 +4512,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.39,
 "ext": {
-"at": "2026-12-04T06:39+09:00",
-"price": 208.0
+"at": "2026-12-04T09:15+09:00",
+"price": 206.27
 },
 "prevClose": 207.62,
 "price": 206.81,
@@ -4585,8 +4589,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.12,
 "ext": {
-"at": "2026-12-04T06:11+09:00",
-"price": 152.32
+"at": "2026-12-04T09:11+09:00",
+"price": 152.86
 },
 "prevClose": 150.63,
 "price": 152.32,
@@ -4596,8 +4600,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.98,
 "ext": {
-"at": "2026-12-04T07:15+09:00",
-"price": 90.75
+"at": "2026-12-04T09:21+09:00",
+"price": 90.1655
 },
 "prevClose": 92.36,
 "price": 90.53,
@@ -4640,8 +4644,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 6.88,
 "ext": {
-"at": "2026-12-04T08:59+09:00",
-"price": 142.05
+"at": "2026-12-04T09:51+09:00",
+"price": 145.0755
 },
 "prevClose": 131.38,
 "price": 140.42,
@@ -4673,8 +4677,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 12.27,
 "ext": {
-"at": "2026-12-04T08:59+09:00",
-"price": 106.4813
+"at": "2026-12-04T09:51+09:00",
+"price": 106.4873
 },
 "prevClose": 90.07,
 "price": 101.12,
@@ -4684,8 +4688,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -5.07,
 "ext": {
-"at": "2026-12-04T08:55+09:00",
-"price": 283.51
+"at": "2026-12-04T09:50+09:00",
+"price": 283.08
 },
 "prevClose": 298.75,
 "price": 283.61,
@@ -4709,8 +4713,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.27,
 "ext": {
-"at": "2026-12-04T06:43+09:00",
-"price": 96.15
+"at": "2026-12-04T09:06+09:00",
+"price": 95.8635
 },
 "prevClose": 95.89,
 "price": 96.15,
@@ -4720,7 +4724,7 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -2.18,
 "ext": {
-"at": "2026-12-04T08:57+09:00",
+"at": "2026-12-04T09:51+09:00",
 "price": 13.48
 },
 "prevClose": 13.78,
@@ -4731,8 +4735,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -2.47,
 "ext": {
-"at": "2026-12-04T08:43+09:00",
-"price": 26.27
+"at": "2026-12-04T09:16+09:00",
+"price": 26.6
 },
 "prevClose": 27.09,
 "price": 26.42,
@@ -4742,8 +4746,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.81,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 138.8014
+"at": "2026-12-04T09:50+09:00",
+"price": 139.05
 },
 "prevClose": 139.87,
 "price": 138.74,
@@ -4775,8 +4779,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.77,
 "ext": {
-"at": "2026-12-04T07:26+09:00",
-"price": 629.89
+"at": "2026-12-04T09:20+09:00",
+"price": 628.48
 },
 "prevClose": 634.8,
 "price": 629.89,
@@ -4786,8 +4790,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.75,
 "ext": {
-"at": "2026-12-04T08:56+09:00",
-"price": 583.0
+"at": "2026-12-04T09:43+09:00",
+"price": 585.0
 },
 "prevClose": 577.38,
 "price": 581.69,
@@ -4819,8 +4823,8 @@
 "at": "2026-12-04T06:01+09:00",
 "change": -0.69,
 "ext": {
-"at": "2026-12-04T07:52+09:00",
-"price": 22.87
+"at": "2026-12-04T09:32+09:00",
+"price": 22.85
 },
 "prevClose": 23.05,
 "price": 22.89,
@@ -4830,8 +4834,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.21,
 "ext": {
-"at": "2026-12-04T07:26+09:00",
-"price": 22.65
+"at": "2026-12-04T09:29+09:00",
+"price": 22.48
 },
 "prevClose": 22.38,
 "price": 22.65,
@@ -4896,8 +4900,8 @@
 "at": "2026-12-04T06:01+09:00",
 "change": 0.67,
 "ext": {
-"at": "2026-12-04T08:18+09:00",
-"price": 137.6
+"at": "2026-12-04T06:53+09:00",
+"price": 137.53
 },
 "prevClose": 136.62,
 "price": 137.53,
@@ -4907,8 +4911,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.03,
 "ext": {
-"at": "2026-12-04T06:01+09:00",
-"price": 212.1
+"at": "2026-12-04T09:29+09:00",
+"price": 211.56
 },
 "prevClose": 212.03,
 "price": 212.1,
@@ -4973,8 +4977,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 0.04,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 421.99
+"at": "2026-12-04T09:51+09:00",
+"price": 423.2
 },
 "prevClose": 424.59,
 "price": 424.76,
@@ -4984,8 +4988,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.47,
 "ext": {
-"at": "2026-12-04T08:59+09:00",
-"price": 376.7
+"at": "2026-12-04T09:51+09:00",
+"price": 377.4
 },
 "prevClose": 370.61,
 "price": 376.05,
@@ -5013,8 +5017,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 3.43,
 "ext": {
-"at": "2026-12-04T08:40+09:00",
-"price": 292.71
+"at": "2026-12-04T09:15+09:00",
+"price": 294.0
 },
 "prevClose": 284.85,
 "price": 294.63,
@@ -5024,8 +5028,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -1.19,
 "ext": {
-"at": "2026-12-04T08:33+09:00",
-"price": 65.3
+"at": "2026-12-04T09:51+09:00",
+"price": 65.22
 },
 "prevClose": 66.13,
 "price": 65.34,
@@ -5053,8 +5057,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.04,
 "ext": {
-"at": "2026-12-04T08:58+09:00",
-"price": 362.8856
+"at": "2026-12-04T09:41+09:00",
+"price": 362.9
 },
 "prevClose": 359.25,
 "price": 362.97,
@@ -5075,8 +5079,8 @@
 "at": "2026-12-04T06:04+09:00",
 "change": 1.16,
 "ext": {
-"at": "2026-12-04T08:30+09:00",
-"price": 118.53
+"at": "2026-12-04T09:19+09:00",
+"price": 118.68
 },
 "prevClose": 117.76,
 "price": 119.13,
@@ -5086,7 +5090,7 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 3.86,
 "ext": {
-"at": "2026-12-04T07:20+09:00",
+"at": "2026-12-04T08:40+09:00",
 "price": 1167.7
 },
 "prevClose": 1125.6,
@@ -5108,8 +5112,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.64,
 "ext": {
-"at": "2026-12-04T08:14+09:00",
-"price": 430.2
+"at": "2026-12-04T08:55+09:00",
+"price": 429.8
 },
 "prevClose": 433.11,
 "price": 430.33,
@@ -5130,8 +5134,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 1.27,
 "ext": {
-"at": "2026-12-04T08:56+09:00",
-"price": 206.13
+"at": "2026-12-04T09:51+09:00",
+"price": 207.0
 },
 "prevClose": 202.97,
 "price": 205.54,
@@ -5152,8 +5156,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.82,
 "ext": {
-"at": "2026-12-04T08:13+09:00",
-"price": 47.41
+"at": "2026-12-04T09:22+09:00",
+"price": 47.254
 },
 "prevClose": 47.82,
 "price": 47.43,
@@ -5170,8 +5174,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 2.04,
 "ext": {
-"at": "2026-12-04T08:59+09:00",
-"price": 331.17
+"at": "2026-12-04T09:51+09:00",
+"price": 333.9605
 },
 "prevClose": 323.2,
 "price": 329.78,
@@ -5192,8 +5196,8 @@
 "at": "2026-12-04T06:01+09:00",
 "change": -0.98,
 "ext": {
-"at": "2026-12-04T07:55+09:00",
-"price": 81.0
+"at": "2026-12-04T09:27+09:00",
+"price": 81.0412
 },
 "prevClose": 81.86,
 "price": 81.06,
@@ -5203,8 +5207,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.95,
 "ext": {
-"at": "2026-12-04T06:43+09:00",
-"price": 242.12
+"at": "2026-12-04T09:19+09:00",
+"price": 242.256
 },
 "prevClose": 244.45,
 "price": 242.12,
@@ -5225,8 +5229,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": -0.47,
 "ext": {
-"at": "2026-12-04T08:33+09:00",
-"price": 125.9
+"at": "2026-12-04T09:15+09:00",
+"price": 125.8977
 },
 "prevClose": 126.64,
 "price": 126.04,
@@ -5236,8 +5240,8 @@
 "at": "2026-12-04T06:00+09:00",
 "change": 3.36,
 "ext": {
-"at": "2026-12-04T08:16+09:00",
-"price": 136.54
+"at": "2026-12-04T09:29+09:00",
+"price": 136.35
 },
 "prevClose": 132.28,
 "price": 136.73,
@@ -5266,8 +5270,8 @@
 "src": "yahoo"
 }
 },
-"fxAt": "2026-12-04T08:59+09:00",
-"fxUSDKRW": 1316.89,
+"fxAt": "2026-12-04T09:51+09:00",
+"fxUSDKRW": 1314.6,
 "missing": {
 "KR": [],
 "US": [
@@ -5276,5 +5280,5 @@
 "WHR PRA"
 ]
 },
-"updatedAt": "2026-12-04T08:59:21+09:00"
+"updatedAt": "2026-12-04T09:51:32+09:00"
 }
